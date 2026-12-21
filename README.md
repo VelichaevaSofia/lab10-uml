@@ -21,3 +21,16 @@
 - **Наследование:** AdministrativeStaff, Dean, Researcher - Employee; Lecturer - Researcher
 - **Композиция:** University - Faculty, Faculty - Institute
 - **Ассоциации:** Faculty-Dean (1:1), Researcher-Institute (1..*), Researcher-Project (0..*), Lecturer-Course (0..*)
+
+### Исходная UML-диаграмма классов
+![Исходная диаграмма классов](diagram_original.png)
+
+### Диаграмма обратного реинжиниринга
+![Диаграмма обратного реинжиниринга](diagram_reverse.png)
+
+### Диаграмма состояний (Project)
+![Диаграмма состояний](диаграмма%20состояний.png)
+
+### Диаграмма последовательностей (Add Faculty)
+![Диаграмма последовательностей](диаграмма%20последовательностей.png)
+
